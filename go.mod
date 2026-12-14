@@ -9,7 +9,7 @@ replace github.com/cyphix/gologg => ../gologg
 require (
 	github.com/alicebob/miniredis/v2 v2.36.1
 	github.com/caarlos0/env/v11 v11.4.1
-	github.com/cyphix/goauth v0.0.0-20261025025610-780011376538
+	github.com/cyphix/goauth v0.0.0-20261214013022-fc2f9cfc5127
 	github.com/cyphix/gologg v0.2.0
 	github.com/golang-migrate/migrate/v4 v4.19.1
 	github.com/joho/godotenv v1.5.1
